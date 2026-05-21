@@ -11,7 +11,7 @@ const {
 
 app.use(express.json());
 
-// Routes
+// Routes-users
 app.post("/users", createUser);
 app.get("/users", getUsers);
 app.get("/users/:id", getUserById);
